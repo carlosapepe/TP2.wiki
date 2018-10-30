@@ -7,13 +7,13 @@ Abaixo são descritos os passos para reprodução.
 O repositório está  dividido em três diretórios principais conforme os exercício requisitados. Dentro de cada diretório datatagramp estão os scripts para execução. 
 
 Comando: 
-
+´´´
 sudo sysctl -w net.ipv4.ip_forward=1
-
+´´´
 habilitar:
-
+´´´
 ./autogen.sh  && ./configure && make
-
+´´´
 
 
 
