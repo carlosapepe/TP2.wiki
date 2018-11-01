@@ -47,7 +47,7 @@ GRAFICO 1
 
 GRAFICO 2
 
-Depois foram feitas 10 execuções com o tamanho 20 da janela, que foi a que apresentou melhor resultado para potência. Observa-se que as repetições apresentaram pouca variação, mantendo-se bem próximos os resultados. Os resultado podem ser observados na tabela 2 
+Depois foram feitas 10 execuções com o tamanho 20 da janela, que foi a que apresentou melhor resultado para potência. Observa-se que as repetições apresentaram pouca variação, mantendo-se bem próximos os resultados. Os resultado podem ser observados na tabela 2.
 
 Tabela 2: Taxa de transferência e Atraso vs Janela tamanho 20 
 
@@ -66,8 +66,10 @@ Tabela 2: Taxa de transferência e Atraso vs Janela tamanho 20
 
 ### Exercício B: Implementação simples do esquema AIMD
 
-Para esse exercício foi implementado um esquema de AIMD (Additive-Increase Multiplicative-Decrease) de forma simples, que utiliza duas variáveis constantes: ALPHA e BETA. Elas trabalham para controlar o aumento da janela quando o RTT fica abaixo de um limite pré-estabelecido e diminui quando o RTT extrapola esse limite. Assim, o arquivo controler.cc foi modificado, alterando diretamente o método _ack_received_, com o intuito de melhorar o RTT.  Desta forma, foram realizados testes com a variação do tamanho da janela, para se obter um melhor resultado. Foram usados o seguintes parâmetros:
+Para esse exercício foi implementado um esquema de AIMD (Additive-Increase Multiplicative-Decrease) de forma simples, que utiliza duas variáveis constantes: ALPHA e BETA. Elas trabalham para controlar o aumento da janela quando o RTT fica abaixo de um limite pré-estabelecido e diminui quando o RTT extrapola esse limite. Assim, o arquivo _controler.cc_ foi modificado, alterando diretamente o método _ack_received_, com o intuito de melhorar o RTT.  Desta forma, foram realizados testes com a variação do tamanho da janela, para se obter um melhor resultado. A tabela 3 apresenta os parâmetros utilizados na implementação do AIMD.
 
+
+Tabela 3: Parâmetros de configuração do AIMD
 |     Parâmetros     |                                               Objetivo                                              | Valores |
 |:------------------:|:---------------------------------------------------------------------------------------------------:|---------|
 |        ALPHA       |             O quanto a janela crescerá enquanto não for atingido o RTT pré-estabelecido             | 1,25    |
