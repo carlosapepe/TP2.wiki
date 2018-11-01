@@ -45,6 +45,8 @@ Tabela 1: Taxa de transferência e Atraso vs Tamanho da janela
 
 Para melhor representação dos resultados obtidos um gráfico foi plotado referente a relação Troughput (Mbits/s) x Delay (ms).
 
+![](https://github.com/carlosapepe/TP1/blob/master/Figura%209.png)
+
 Figura 1: Troughput vs Delay de sinal com percentil de 95% 
 
 A Figura 2 apresenta a relação de potência x Tamanho da janela. Pode-se observar que a melhor potência alcançada foi com a janela de tamanho 20. 
