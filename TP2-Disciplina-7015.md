@@ -70,6 +70,7 @@ Para esse exercício foi implementado um esquema de AIMD (Additive-Increase Mult
 
 
 Tabela 3: Parâmetros de configuração do AIMD
+
 |     Parâmetros     |                                               Objetivo                                              | Valores |
 |:------------------:|:---------------------------------------------------------------------------------------------------:|---------|
 |        ALPHA       |             O quanto a janela crescerá enquanto não for atingido o RTT pré-estabelecido             | 1,25    |
