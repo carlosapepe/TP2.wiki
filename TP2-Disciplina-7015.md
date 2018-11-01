@@ -101,6 +101,21 @@ Depois da escolhas do parâmetros,foram executados diversos testes com objetivo 
 | 9       | 2,80      |  103  | 27,18     |
 | 10      | 2,63      | 105   | 25,05     |
 
+Adicionalmente foram feitos testes variando o Valor de BETA para 0,75, com o objetivo de analisar o impacto da redução do tamanho da janela quando ocorre um congestionamento qual o comportamento do AIMD. Assim a tabela X apresenta o resultado dos testes realizados. Percebe-se uma pequena melhora na potência onde o melhor foi de 29,80.
+
+| Execuções  | Troughput | Delay | Potencia  |
+|:----------:|:---------:|:-----:|:---------:|
+|      1     |    2,76   |  105  |   26,29   |
+|      2     |    2,95   |  105  |   28,10   |
+|      3     |    2,86   |  109  |   26,24   |
+|      4     |    2,74   |  105  |   26,10   |
+|      5     |    2,9    |  100  |   29,00   |
+|      6     |    2,79   |  106  |   26,32   |
+|      7     |    3,04   |  102  |   29,80   |
+|      8     |    2,75   |  105  |   26,19   |
+|      9     |    2,83   |  102  |   27,75   |
+|     10     |    2,84   |  104  |   27,31   |
+
 
 ### Exercício C: Maximização da Potência 
 
