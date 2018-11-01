@@ -51,6 +51,8 @@ Figura 1: Troughput vs Delay de sinal com percentil de 95%
 
 A Figura 2 apresenta a relação de potência x Tamanho da janela. Pode-se observar que a melhor potência alcançada foi com a janela de tamanho 20. 
 
+![](https://github.com/carlosapepe/TP2/blob/master/Imagens/1.jpeg)
+
 Figura 2: Potência x Tamanho da janela
 
 Depois foram feitas 10 execuções com o tamanho 20 da janela, que foi a que apresentou melhor resultado para potência. Observa-se que as repetições apresentaram pouca variação, mantendo-se bem próximos os resultados. Os resultado podem ser observados na tabela 2.
