@@ -140,7 +140,8 @@ Tabela 6: Repetição da janela de tamanho 2 com BETA = 0,75 e ALPHA = 1,25
 
 ### Exercício C: Maximização da Potência 
 
-Visando melhorar o desempenho do AIMD implementado no exercício anterior, foi avaliado averiguar melhorias a partir da diminuição do temporizador de espera que reconhece o recebimento do pacote enviado. Os ganhos foram bastantes significativos quando  o temporizador foi ajustados entre valores de 80 a 60 ms, diferente do que 1 segundo que era usado anteriormente.  
+Visando melhorar o desempenho do AIMD implementado no exercício anterior, foram pesquisados algorítimos de controle de congestionamento para maximar a potência. Entre os pesquisados [1] apresentou uma conceitos interessantes a serem aplicados buscando melhorias. Segundo os autores a diminuição do temporizador de espera já apresenta um ganho, bem como o recuo do RTT quando a fila de atraso excede o limite pre-estipulado. Assim, 
+foi avaliado melhorias a partir da diminuição do temporizador de espera que reconhece o recebimento do pacote enviado. Os ganhos foram bastantes significativos quando  o temporizador foi ajustados entre valores de 80 a 60 ms, diferente do que 1 segundo que era usado anteriormente.  
 
 Buscando maiores ganhos a utilização do cálculo do RTT com base no RTT mínimo auxilia a estimar o tempo mínimo de envio de um pacote correspondente a metade do RTT mínimo. Os cálculos são realizados sempre que um ACK é recebido. O aumento e diminuição da janela ocorre de forma mais lenta que outros mecanismo, o que vai se assemelha com o slow start usado pelo TPC. 
 
@@ -151,3 +152,6 @@ O janela foi fixa no tamanho 1, limitando-se ao intervalo de 1,50. Depois de faz
 
 ### Exercício D: Escolha um nome legal
 gloriaadeux (GD) 
+
+#**Referencias:** 
+Leith, D. J., Shorten, R. N., McCullagh, G., Heffner, J., Dunn, L., & Baker, F. (2007). Delay-based AIMD congestion control.
