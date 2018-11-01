@@ -88,6 +88,9 @@ Tabela 3: Parâmetros de configuração do AIMD
 
 Depois da escolhas do parâmetros,foram executados diversos testes com objetivo de encontrar a melhor potência com a implementação do AIM, para isso a janela foi variada entre os valores 1 até 10. Obtendo-se o melhor resultado com o tamanho 2 de janela.
 
+
+Tabela 4: Valores obtidos com o AIMD
+
 | Janela  | Troughput | Delay | Potência  |
 |---------|-----------|-------|-----------|
 | 1       | 2,81      | 105   | 26,76     |
@@ -101,7 +104,9 @@ Depois da escolhas do parâmetros,foram executados diversos testes com objetivo 
 | 9       | 2,80      |  103  | 27,18     |
 | 10      | 2,63      | 105   | 25,05     |
 
-Adicionalmente foram feitos testes variando o Valor de BETA para 0,75, e ALPHA 1,0, com o objetivo de analisar o impacto da redução do tamanho da janela quando ocorre um congestionamento qual o comportamento do AIMD. Assim a tabela X apresenta o resultado dos testes realizados. Percebe-se uma pequena melhora na potência onde o melhor foi de 29,80.
+Adicionalmente foram feitos testes variando o Valor de BETA para 0,75, e ALPHA 1,0, e a janela com o tamanho 2 com o objetivo de analisar o impacto da redução do tamanho da janela quando ocorre um congestionamento qual o comportamento do AIMD. Assim a tabela 5 apresenta o resultado dos testes realizados. Percebe-se uma pequena melhora na potência onde o melhor foi de 29,80.
+
+Tabela 5: Repetição da janela de tamanho 2 com BETA = 0,75  e ALPHA = 1,0 
 
 | Execuções  | Troughput | Delay | Potencia  |
 |:----------:|:---------:|:-----:|:---------:|
@@ -117,8 +122,23 @@ Adicionalmente foram feitos testes variando o Valor de BETA para 0,75, e ALPHA 1
 |     10     |    2,84   |  104  |   27,31   |
 
 
-### Exercício C: Maximização da Potência 
+Finalmente foram feitos testes variando o Valor de BETA para 0,75, e ALPHA 1,25 e a janela com tamanho 2. Com o objetivo de analisar o impacto da redução do tamanho da janela quando ocorre um congestionamento qual o comportamento do AIMD. Assim a tabela 6 apresenta o resultado dos testes realizados. Percebe-se uma pequena melhora na potência onde o melhor foi de 29,42.
 
+Tabela 6: Repetição da janela de tamanho 2 com BETA = 0,75 e ALPHA = 1,25
+
+| Execuções  | Troughput | Delay | Potencia  |
+|:----------:|:---------:|:-----:|:---------:|
+|      1     |    2,91   |  108  |   26,94   |
+|      2     |    2,71   |  101  |   26,83   |
+|      3     |    2,9    |  110  |   26,36   |
+|      4     |    2,87   |  104  |   27,60   |
+|      5     |    2,87   |  105  |   27,33   |
+|      6     |    2,7    |  102  |   26,47   |
+|      7     |    2,72   |  113  |   24,07   |
+|      8     |    3,03   |  103  |   29,42   |
+|      9     |    3,03   |  109  |   27,80   |
+
+### Exercício C: Maximização da Potência 
 
 Visando melhorar o desempenho do AIMD implementado no exercício anterior, foi avaliado averiguar melhorias a partir da diminuição do temporizador de espera que reconhece o recebimento do pacote enviado. Os ganhos foram bastantes significativos quando  o temporizador foi ajustados entre valores de 80 a 60 ms, diferente do que 1 segundo que era usado anteriormente.  
 
