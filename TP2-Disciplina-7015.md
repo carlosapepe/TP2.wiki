@@ -14,7 +14,7 @@ sudo sysctl -w net.ipv4.ip_forward=1
 ```
 ./autogen.sh  && ./configure && make
 ```
-## # Exercício A: Variação do tamanho da janela 
+### Exercício A: Variação do tamanho da janela 
 
 Foi utilizado um crescente de 5 em 5 no tamanho da janela de congestionamento **(CWND)**, assim, a simulação começou com o valor 5 e variou até 100. A escolha por essa abordagem foi com o intuito de compreender como essa variação da janela afeta o **(Throughput)** e o **(Delay)**. Assim, foram rodados diversos diversos teste com o intuito de alcançar uma melhor potência. Para se ter uma melhor resultados cada janela foi testada 5 vezes e retirada a média desses resultados. Com tudo, os testes realizados demonstram um melhor ganho quando o tamanho da janela varia de tamanho 10 até tamanho 25 onde foi atingida uma melhor potência. Como pode ser observado na tabela abaixo. 
 
@@ -47,3 +47,11 @@ Foi utilizado um crescente de 5 em 5 no tamanho da janela de congestionamento **
 |         90         |         4,98        |     970    |    5,13   |
 |         95         |         4,99        |    1009    |    4,95   |
 |         100        |          5          |    1042    |    4,80   |
+
+
+
+### Exercício B: Implementação simples do esquema AIMD
+
+### Exercício C: Maximização da Potência 
+### Exercício D: Escolha um nome legal
+gloriaadeux
