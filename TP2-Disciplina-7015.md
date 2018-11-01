@@ -153,5 +153,5 @@ O janela foi fixa no tamanho 1, limitando-se ao intervalo de 1,50. Depois de faz
 ### Exercício D: Escolha um nome legal
 gloriaadeux (GD) 
 
-#**Referencias:** 
+## **Referencias:** 
 Leith, D. J., Shorten, R. N., McCullagh, G., Heffner, J., Dunn, L., & Baker, F. (2007). Delay-based AIMD congestion control.
