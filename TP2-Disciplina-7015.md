@@ -6,6 +6,8 @@ Abaixo são descritos os passos para reprodução.
 
 O repositório está  dividido em três diretórios principais conforme os exercício requisitados. Dentro de cada diretório datatagramp estão os scripts para execução. 
 
+https://web.stanford.edu/class/cs344g/contest.html
+
 **habilitar:**
 ```
 sudo sysctl -w net.ipv4.ip_forward=1
