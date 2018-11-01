@@ -23,7 +23,7 @@ Foi utilizado um crescente de 5 em 5 no tamanho da janela de congestionamento **
 
 
 
-
+**Tabela 1: Taxa de transferência e Atraso vs Tamanho da janela **
 
 | Tamanho da Janela  | Troughput (Mbits/s) | Delay (ms) | Potência  |
 |:------------------:|---------------------|------------|-----------|
@@ -47,6 +47,13 @@ Foi utilizado um crescente de 5 em 5 no tamanho da janela de congestionamento **
 |         90         |         4,98        |     970    |    5,13   |
 |         95         |         4,99        |    1009    |    4,95   |
 |         100        |          5          |    1042    |    4,80   |
+
+GRAFICO 1 
+GRAFICO 2
+
+Depois foram feitas 10 execuções com o tamanho 20 da janela, que foi a que apresentou melhor resultado para potência. Observa-se que as repetições apresentaram pouca variação, mantendo-se bem próximos os resultados. Os resultado podem ser observados na tabela 2 
+
+Tabela 2: Taxa de transferência e Atraso vs Janela tamanho 20 
 
 | Execuções  | Troughput | Delay | Potencia  |
 |:----------:|:---------:|:-----:|:---------:|
