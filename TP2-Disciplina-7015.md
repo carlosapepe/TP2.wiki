@@ -79,5 +79,16 @@ Tabela 3: Parâmetros de configuração do AIMD
 |    Limite do RTT   | O quanto o janela de congestionamento pode ser aumentada e a partir de qual valor ela será reduzida | 1cd00ms    |
 
 ### Exercício C: Maximização da Potência 
+
+
+Visando melhorar o desempenho do AIMD implementado no exercício anterior, foi avaliado averiguar melhorias a partir da diminuição do temporizador de espera que reconhece o recebimento do pacote enviado. Os ganhos foram bastantes significativos quando  o temporizador foi ajustados entre valores de 80 a 60 ms, diferente do que 1 segundo que era usado anteriormente.  
+
+Buscando maiores ganhos a utilização do cálculo do RTT com base no RTT mínimo auxilia a estimar o tempo mínimo de envio de um pacote correspondente a metade do RTT mínimo. Os cálculos são realizados sempre que um ACK é recebido. O aumento e diminuição da janela ocorre de forma mais lenta que outros mecanismo, o que vai se assemelha com o slow start usado pelo TPC. 
+
+Com relação ao tamanho da janela, ela ficou restrita ao tamanho de intervalo 1,50, o que ajuda a evitar um congestionamento grande do canal onde os dados estão trafegando. 
+
+
+O janela foi fixa no tamanho 1, limitando-se ao intervalo de 1,50. Depois de fazer vários testes, foi identificado que o limite superior 75, apresentou um melhor resultado na potência 39,73, como pode ser observado na figura abaixo:
+
 ### Exercício D: Escolha um nome legal
 gloriaadeux (GD) 
