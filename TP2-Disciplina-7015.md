@@ -86,7 +86,20 @@ Tabela 3: Parâmetros de configuração do AIMD
 | Tamanho  da janela |                                          Variação da janela                                         | 1-10    |
 |    Limite do RTT   | O quanto o janela de congestionamento pode ser aumentada e a partir de qual valor ela será reduzida | 100ms    |
 
-A partir desses parâmetros os a geração dos teste buscou encontrar uma melhor janela, como pode ser observado na tabalela  
+Depois da escolhas do parâmetros,foram executados diversos testes com objetivo de encontrar a melhor potência com a implementação do AIM, para isso a janela foi variada entre os valores 1 até 10. Obtendo-se o melhor resultado com o tamanho 2 de janela.
+
+| Janela  | Troughput | Delay | Potência  |
+|---------|-----------|-------|-----------|
+| 1       | 2,81      | 105   | 26,76     |
+| 2       | 2,88      | 102   | 28,24     |
+| 3       | 2,74      | 100   | 27,40     |
+| 4       | 2,67      | 103   | 25,92     |
+| 5       | 2,90      | 105   | 27,62     |
+| 6       | 2,80      | 107   | 26,17     |
+| 7       | 2,84      | 104   | 27,31     |
+| 8       | 2,77      | 111   | 24,95     |
+| 9       | 2,80      |  103  | 27,18     |
+| 10      | 2,63      | 105   | 25,05     |
 
 
 ### Exercício C: Maximização da Potência 
