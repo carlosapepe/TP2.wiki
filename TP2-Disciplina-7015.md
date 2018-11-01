@@ -22,8 +22,7 @@ Foi utilizado um crescente de 5 em 5 no tamanho da janela de congestionamento **
 
 
 
-
-**Tabela 1: Taxa de transferência e Atraso vs Tamanho da janela **
+Tabela 1: Taxa de transferência e Atraso vs Tamanho da janela **
 
 | Tamanho da Janela  | Troughput (Mbits/s) | Delay (ms) | Potência  |
 |:------------------:|---------------------|------------|-----------|
@@ -49,6 +48,7 @@ Foi utilizado um crescente de 5 em 5 no tamanho da janela de congestionamento **
 |         100        |          5          |    1042    |    4,80   |
 
 GRAFICO 1 
+
 GRAFICO 2
 
 Depois foram feitas 10 execuções com o tamanho 20 da janela, que foi a que apresentou melhor resultado para potência. Observa-se que as repetições apresentaram pouca variação, mantendo-se bem próximos os resultados. Os resultado podem ser observados na tabela 2 
@@ -63,12 +63,19 @@ Tabela 2: Taxa de transferência e Atraso vs Janela tamanho 20
 |      4     |    3,12   |  268  |   11,64   |
 |      5     |    3,08   |  273  |   11,28   |
 |      6     |    3,05   |  274  |   11,13   |
-|      7     |    3,1    |  277  |   11,19   |
-|      8     |    3,1    |  273  |   11,36   |
+|      7     |    3,10   |  277  |   11,19   |
+|      8     |    3,10   |  273  |   11,36   |
 |      9     |    3,11   |  276  |   11,27   |
-|     10     |    3,1    |  273  |   11,36   |
+|     10     |    3,10   |  273  |   11,36   |
 
 ### Exercício B: Implementação simples do esquema AIMD
+
+|     Parâmetros     |                                               Objetivo                                              | Valores |
+|:------------------:|:---------------------------------------------------------------------------------------------------:|---------|
+|        ALPHA       |             O quanto a janela crescerá enquanto não for atingido o RTT pré-estabelecido             | 1,25    |
+|        BETA        |                     O quanto a janela será reduzida quando o RTT atinge o limiar                    | 0,5     |
+| Tamanho  da janela |                                          Variação da janela                                         | 1-10    |
+|    Limite do RTT   | O quanto o janela de congestionamento pode ser aumentada e a partir de qual valor ela será reduzida | 60ms    |
 
 ### Exercício C: Maximização da Potência 
 ### Exercício D: Escolha um nome legal
