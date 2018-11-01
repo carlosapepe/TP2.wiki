@@ -1,12 +1,10 @@
-Este documento apresenta as instruções do TP2 referente a disciplina de Gestão de Redes (INFO-7015)
+Este documento apresenta as instruções do TP2 referente a disciplina de Gestão de Redes (INFO-7015) do Programa de Pós-Graduação em Informática da UPFR.
 
-Abaixo são descritos os passos para reprodução. 
+## Abaixo são descritos os passos se serem seguidos  para reprodução. 
 
-### Instruções
+O repositório está  dividido em três diretórios principais  conforme os exercício requisitados. Dentro de cada diretŕio datatagramp estão os scripts para execução. O unico arquivo alterado foi o controller.cc que é deiferente para cada um dos exercidos. 
 
-O repositório está  dividido em três diretórios principais conforme os exercício requisitados. Dentro de cada diretório datatagramp estão os scripts para execução. 
-
-https://web.stanford.edu/class/cs344g/contest.html
+O experimento deve ser instalado conforme a descrição contida na pagina: https://web.stanford.edu/class/cs344g/contest.html 
 
 **habilitar:**
 ```
