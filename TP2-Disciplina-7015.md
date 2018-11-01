@@ -145,10 +145,39 @@ foi avaliado melhorias a partir da diminuição do temporizador de espera que re
 
 Buscando maiores ganhos a utilização do cálculo do RTT com base no RTT mínimo auxilia a estimar o tempo mínimo de envio de um pacote correspondente a metade do RTT mínimo. Os cálculos são realizados sempre que um ACK é recebido. O aumento e diminuição da janela ocorre de forma mais lenta que outros mecanismo, o que vai se assemelha com o slow start usado pelo TPC. 
 
-Com relação ao tamanho da janela, ela ficou restrita ao tamanho de intervalo 1,50, o que ajuda a evitar um congestionamento grande do canal onde os dados estão trafegando. 
+Com relação ao tamanho da janela, ela ficou restrita ao tamanho de intervalo 1,50, o que ajuda a evitar um congestionamento maior do canal onde os dados estão trafegando. Esse tamanho de janela impede que o congestionamento cresça exponencialmente, o que melhor o controle de congestionamento. 
 
 
-O janela foi fixa no tamanho 1, limitando-se ao intervalo de 1,50. Depois de fazer vários testes, foi identificado que o limite superior 75, apresentou um melhor resultado na potência 39,73, como pode ser observado na figura abaixo:
+O janela foi fixa no tamanho 1, limitando-se ao intervalo de 1,50. Depois de fazer vários testes, foi identificado que o limite superior 70, apresentou um melhor resultado na potência 40,66, como pode ser observado na tabela 7 abaixo:
+
+Tabela 7: Potência x Tamanho da janela
+
+| Execuções  | Troughput | Delay | Potencia  |
+|:----------:|:---------:|:-----:|:---------:|
+|      1     |    3,58   |  101  |   35,45   |
+|      2     |    3,86   |   99  |   38,99   |
+|      3     |    4,9    |  120  |   40,83   |
+|      4     |    3,94   |  100  |   39,40   |
+|      5     |    3,54   |   99  |   35,76   |
+|      6     |    3,7    |   92  |   40,22   |
+|      7     |    3,95   |   99  |   39,90   |
+|      8     |    3,62   |   89  |   40,67   |
+|      9     |     4     |  118  |   33,90   |
+|     10     |    3,9    |  106  |   36,79   |
+|     11     |    3,65   |   97  |   37,63   |
+|     12     |    3,76   |   97  |   38,76   |
+|     13     |    3,77   |  102  |   36,96   |
+|     14     |    3,86   |  104  |   37,12   |
+|     15     |    3,85   |  103  |   37,38   |
+|     16     |    3,53   |   89  |   39,66   |
+|     17     |    3,62   |   92  |   39,35   |
+|     18     |    3,6    |   96  |   37,50   |
+|     19     |    3,58   |   98  |   36,53   |
+|     20     |    3,57   |   95  |   37,58   |
+|     21     |    3,58   |   99  |   36,16   |
+
+
+Depois de diversos testes sobre o mecanismo, o melhor valor obtido foi de 40,66, como pode ser conferido no link: http://cs344g.keithw.org/report/?gloriaadeux-1539197285-ahphahda. Ao final a busca por uma maior potência apresentou alguns adaptações, já que foi preciso adequar valores para o RTT minimo, além de buscar os melhores valores para DELTA e ALPHA, entretanto, foi possível alcançar resultados satisfatório com a implementação do mecanismo.  
 
 ### Exercício D: Escolha um nome legal
 gloriaadeux (GD) 
