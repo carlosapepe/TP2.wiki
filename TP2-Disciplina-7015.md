@@ -18,11 +18,7 @@ sudo sysctl -w net.ipv4.ip_forward=1
 
 Foi utilizado um crescente de 5 em 5 no tamanho da janela de congestionamento **(CWND)**, assim, a simulação começou com o valor 5 e variou até 100. A escolha por essa abordagem foi com o intuito de compreender como essa variação da janela afeta o **(Throughput)** e o **(Delay)**. Assim, foram rodados diversos diversos teste com o intuito de alcançar uma melhor potência. Para se ter uma melhor resultados cada janela foi testada 5 vezes e retirada a média desses resultados. Com tudo, os testes realizados demonstram um melhor ganho quando o tamanho da janela varia de tamanho 10 até tamanho 25 onde foi atingida uma melhor potência. Como pode ser observado na tabela abaixo. 
 
-
-
-
-
-Tabela 1: Taxa de transferência e Atraso vs Tamanho da janela **
+Tabela 1: Taxa de transferência e Atraso vs Tamanho da janela 
 
 | Tamanho da Janela  | Troughput (Mbits/s) | Delay (ms) | Potência  |
 |:------------------:|---------------------|------------|-----------|
@@ -69,6 +65,8 @@ Tabela 2: Taxa de transferência e Atraso vs Janela tamanho 20
 |     10     |    3,10   |  273  |   11,36   |
 
 ### Exercício B: Implementação simples do esquema AIMD
+
+Para esse exercício foi implementado um esquema de AIMD (Additive-Increase Multiplicative-Decrease) de forma simples, que utiliza duas variáveis constantes: ALPHA e BETA. Elas trabalham para controlar o aumento da janela quando o RTT fica abaixo de um limite pré-estabelecido e diminui quando o RTT extrapola esse limite. Assim, o arquivo controler.cc foi modificado, alterando diretamente o método _ack_received_, com o intuito de melhorar o RTT.  Desta forma, foram realizados testes com a variação do tamanho da janela, para se obter um melhor resultado. Foram usados o seguintes parâmetros:
 
 |     Parâmetros     |                                               Objetivo                                              | Valores |
 |:------------------:|:---------------------------------------------------------------------------------------------------:|---------|
