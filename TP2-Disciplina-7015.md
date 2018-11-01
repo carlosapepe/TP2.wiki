@@ -76,7 +76,7 @@ Tabela 3: Parâmetros de configuração do AIMD
 |        ALPHA       |             O quanto a janela crescerá enquanto não for atingido o RTT pré-estabelecido             | 1,25    |
 |        BETA        |                     O quanto a janela será reduzida quando o RTT atinge o limiar                    | 0,5     |
 | Tamanho  da janela |                                          Variação da janela                                         | 1-10    |
-|    Limite do RTT   | O quanto o janela de congestionamento pode ser aumentada e a partir de qual valor ela será reduzida | 60ms    |
+|    Limite do RTT   | O quanto o janela de congestionamento pode ser aumentada e a partir de qual valor ela será reduzida | 1cd00ms    |
 
 ### Exercício C: Maximização da Potência 
 ### Exercício D: Escolha um nome legal
