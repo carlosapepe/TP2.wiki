@@ -48,10 +48,21 @@ Foi utilizado um crescente de 5 em 5 no tamanho da janela de congestionamento **
 |         95         |         4,99        |    1009    |    4,95   |
 |         100        |          5          |    1042    |    4,80   |
 
-
+| Execuções  | Troughput | Delay | Potencia  |
+|:----------:|:---------:|:-----:|:---------:|
+|      1     |    3,19   |  271  |   11,77   |
+|      2     |    3,04   |  272  |   11,18   |
+|      3     |    2,96   |  280  |   10,57   |
+|      4     |    3,12   |  268  |   11,64   |
+|      5     |    3,08   |  273  |   11,28   |
+|      6     |    3,05   |  274  |   11,13   |
+|      7     |    3,1    |  277  |   11,19   |
+|      8     |    3,1    |  273  |   11,36   |
+|      9     |    3,11   |  276  |   11,27   |
+|     10     |    3,1    |  273  |   11,36   |
 
 ### Exercício B: Implementação simples do esquema AIMD
 
 ### Exercício C: Maximização da Potência 
 ### Exercício D: Escolha um nome legal
-gloriaadeux
+gloriaadeux (GD) 
