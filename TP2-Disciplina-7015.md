@@ -55,7 +55,7 @@ A Figura 2 apresenta a relação de potência x Tamanho da janela. Pode-se obser
 
 Figura 2: Potência x Tamanho da janela
 
-Depois foram feitas 10 execuções com o tamanho 20 da janela, que foi a que apresentou melhor resultado para potência. Observa-se que as repetições apresentaram pouca variação, mantendo-se bem próximos os resultados. Os resultado podem ser observados na tabela 2.
+Depois de observar o melhor, foram feitas 10 execuções com o tamanho da janela com o valor 20, sendo o valor que  apresentou melhor resultado para potência. Observa-se que as repetições apresentaram pouca variação, mantendo-se bem próximos os resultados. Os resultado podem ser observados na tabela 2.
 
 Tabela 2: Taxa de transferência e Atraso vs Janela tamanho 20 
 
