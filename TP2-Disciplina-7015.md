@@ -45,7 +45,7 @@ Tabela 1: Taxa de transferência e Atraso vs Tamanho da janela
 
 Para melhor representação dos resultados obtidos um gráfico foi plotado referente a relação Troughput (Mbits/s) x Delay (ms) que pode ser observado na Figura 1.
 
-![](https://github.com/carlosapepe/TP2/blob/master/Imagens/2.jpeg)
+![CS244](https://github.com/carlosapepe/TP2/blob/master/Imagens/2.jpeg)
 
 Figura 1: Troughput vs Delay de sinal com percentil de 95% 
 
@@ -85,6 +85,9 @@ Tabela 3: Parâmetros de configuração do AIMD
 |        BETA        |                     O quanto a janela será reduzida quando o RTT atinge o limiar                    | 0,5     |
 | Tamanho  da janela |                                          Variação da janela                                         | 1-10    |
 |    Limite do RTT   | O quanto o janela de congestionamento pode ser aumentada e a partir de qual valor ela será reduzida | 100ms    |
+
+A partir desses parâmetros os a geração dos teste buscou encontrar uma melhor janela, como pode ser observado na tabalela  
+
 
 ### Exercício C: Maximização da Potência 
 
